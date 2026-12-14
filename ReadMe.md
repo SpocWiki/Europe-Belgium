@@ -1221,6 +1221,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 
 Population in 1000s as of @2024
 
+Cities <a id="cities"></a>: 
+
 | City                                                                                                        | Region                                                       | Pop/k |
 | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ | -------: |
 | [[Regions~Belgium/Vlaanderen/counties~Vlaanderen/Antwerp/City/Antwerpen/|Antwerpen]]                | [[Regions~Belgium/Vlaanderen/|Flanders]]             |  544.759 |
@@ -1232,6 +1234,8 @@ Population in 1000s as of @2024
 | [[Regions~Belgium/Wallonie/counties~Wallonie/Namur,Province/City/Namur,Cité/|Namur]]                | [[Regions~Belgium/Wallonie/|Wallonia]]               |  111.432 |
 | [[Regions~Belgium/Vlaanderen/counties~Vlaanderen/Flemish_Brabant/City/Leuven/|Leuven]]              | [[Regions~Belgium/Vlaanderen/|Flanders]]             |  102.275 |
 | [[Regions~Belgium/Wallonie/counties~Wallonie/Hainaut/City/Mons/|Mons]]                              | [[Regions~Belgium/Wallonie/|Wallonia]]               |   95.887 |
+
+^cities
 
 ![[Great_coat_of_arms_of_Belgium.svg|750]]
 
